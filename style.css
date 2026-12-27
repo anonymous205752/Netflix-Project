@@ -1,0 +1,454 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0 auto !important;
+    max-width: 2000px !important;
+    background-color: black !important;
+}
+.hero{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8)), url(./images/imgi_6_NG-en-20261207-TRIFECTA-perspective_bafb4c25-f624-4dbe-afc2-960a78dc158d_small.jpg) !important;
+    background-size: 100% 100% !important;
+    width: auto;
+    height: auto;
+    border-radius: 50px;
+}
+.hero .navbar{
+    background-color: transparent !important;
+
+}
+.hero .navbar .container-fluid{
+    display: flex !important;
+    justify-content: space-between !important;
+    margin: 0 100px !important;
+    background-color: transparent !important;
+}
+.hero .navbar .container-fluid a img{
+    width: 200px;
+    height: auto;
+}
+.hero .navbar .container-fluid button{
+    border: 1px solid red !important;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 14px;
+color: rgb(255, 255, 255);
+    background-color: #E50914 !important;
+    padding: 10px 25px;
+}
+.hero .hcontent{
+    margin-top: 200px;
+    text-align: center;
+}
+.hero .hcontent h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 64px;
+font-weight: 700;
+line-height: 80px;
+color: rgb(255, 255, 255);
+}
+.hero .hcontent h3{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 20px;
+font-weight: 500;
+line-height: normal;
+color: rgb(255, 255, 255);
+}
+.hero .hcontent p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(255, 255, 255);
+padding-top: 20px;
+}
+.hero .hcontent form input{
+    background: none;
+    width: 500px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid white;
+}
+.hero .hcontent form button{
+    padding: 10px 22px 15px 25px;
+    background-color: #E50914;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: 24px;
+color: rgb(255, 255, 255);
+border: none;
+}
+.carousel{
+    margin: 10px 100px !important;
+}
+.carousel-inner .carousel-item img{
+    max-width: 100% !important;
+    height: auto !important;
+}
+.cards{
+    margin: 35px 100px;
+}
+.cards h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: normal;
+color: rgb(255, 255, 255);
+}
+.card{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 10px;
+    border: none;
+}
+.card1{
+    margin-top: 10px;
+    background-color: #1E1427;
+    width: 100%;
+    height: auto;
+    padding: 50px;
+    border-radius: 10px;
+    /* text-align: center; */
+}
+.cards .card .card1 h2{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: normal;
+color: rgb(255, 255, 255);
+margin: 10px 10px;
+}
+.cards .card .card1 p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: normal;
+color: rgba(255, 255, 255, 0.7);
+margin: 10px 15px;
+}
+.cards .card .card1 p img{
+    float: right;
+}
+.faq{
+    margin: 20px 100px;
+}
+.faq h1{
+    margin-bottom: 10px;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: normal;
+color: rgb(255, 255, 255);
+}
+.faq .accordion{
+    display: grid !important;
+    row-gap: 10px !important;
+}
+.faq .accordion .accordion-item .accordion-header{
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+.faq .accordion .accordion-item, .accordion-header, .accordion-body{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 400;
+line-height: normal;
+color: rgb(255, 255, 255);
+    background-color: #2D2D2D !important;
+    padding: 20px !important;
+}
+.faq .accordion .accordion-item, .accordion-header, .accordion-body, strong{
+     font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 400;
+line-height: normal;
+color: rgb(255, 255, 255);
+
+}
+.faq .accordion .accordion-item .accordion-header .accordion-icon{
+    float: right !important;
+}
+.memsign{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.memsign p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(255, 255, 255);
+padding-top: 20px;
+}
+.memsign form input{
+    background: none;
+    width: 500px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid white;
+}
+.memsign form button{
+    padding: 10px 22px 15px 25px;
+    background-color: #E50914;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: 24px;
+color: rgb(255, 255, 255);
+border: none;
+}
+footer{
+    margin: 20px 100px;
+}
+footer .footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    row-gap: 10px;
+    margin-top: 10px;
+}
+footer a{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: normal;
+color: rgba(255, 255, 255, 0.7);
+gap: 10px;
+}
+footer p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: normal;
+color: rgba(255, 255, 255, 0.7);
+margin-top: 20px;
+}
+
+
+/* RESPONSIVESNESS */
+@media (max-width:500px) {
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .hero{
+        border-radius: 0;
+        width: auto;
+        height: 65vh;
+    }
+    .hero .navbar .container-fluid{
+        margin: 0 10px !important;
+    }
+    .hero .hcontent{
+    margin-top: 100px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+    .hero .hcontent h1{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 30px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(255, 255, 255);
+}
+  .hero .hcontent h3{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 15px;
+font-weight: 400;
+line-height: normal;
+color: rgb(255, 255, 255);
+}
+.hero .hcontent p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(255, 255, 255);
+padding-top: 20px;
+}
+.hero .hcontent form input{
+    background: none;
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid white;
+}
+.hero .hcontent form button{
+    padding: 10px 22px 15px 25px;
+    background-color: #E50914;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: 24px;
+color: rgb(255, 255, 255);
+border: none;
+margin-top: 10px;
+}
+.carousel{
+    margin: 10px 10px !important;
+}
+.cards{
+    margin: 10px 10px;
+}
+.card{
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 10px;
+    border: none;
+}
+.card1{
+    margin-top: 10px;
+    background-color: #1E1427;
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border-radius: 10px;
+    /* text-align: center; */
+}
+.faq{
+    margin: 20px 10px;
+}
+
+.faq .accordion .accordion-item, .accordion-header, .accordion-body{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: normal;
+color: rgb(255, 255, 255);
+    background-color: #2D2D2D !important;
+    padding: 10px !important;
+}
+.faq .accordion .accordion-item, .accordion-header, .accordion-body, strong{
+     font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 20px;
+font-weight: 400;
+line-height: normal;
+color: rgb(255, 255, 255);
+
+}
+ .memsign{
+    margin: 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.memsign p{
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: rgb(255, 255, 255);
+padding-top: 20px;
+}
+.memsign form input{
+    background: none;
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid white;
+}
+.memsign form button{
+    padding: 10px 22px 15px 25px;
+    background-color: #E50914;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+font-size: 24px;
+font-weight: 500;
+line-height: 24px;
+color: rgb(255, 255, 255);
+border: none;
+margin-top: 10px;
+}
+footer{
+    margin: 20px 10px;
+}
+footer .footer{
+    grid-template-columns: 1fr;
+}
+}
+@media (min-width:501px) and (max-width:800px) {
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .hero .navbar .container-fluid{
+        margin: 0 20px !important;
+    }
+    .hero .hcontent{
+        margin-top: 150px;
+    }
+    .carousel{
+        margin: 10px 20px !important;
+    }
+    .cards{
+        margin: 10px 20px;
+    }
+    .card{
+        grid-template-columns: 1fr;
+    }
+    .card1{
+        padding: 20px;
+    }
+    .faq{
+        margin: 10px 20px;
+    }
+    footer{
+        margin: 20px 20px;
+    }
+    footer .footer{
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+@media (min-width:801px) and (max-width:1200px) {
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .hero .navbar .container-fluid{
+        margin: 0 30px;
+    }
+    .carousel{
+        margin: 10px 30px !important;
+    }
+    .cards{
+        margin: 35px 30px;
+    }
+    .card{
+        grid-template-columns: 1fr 1fr;
+    }
+    .faq{
+        margin: 20px 30px;
+    }
+    footer{
+        margin: 20px 30px;
+    }
+    footer .footer{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    
+}
+
